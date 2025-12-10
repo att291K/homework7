@@ -91,4 +91,4 @@ function changeColor() {
     const random2 = () => Math.floor(Math.random() * 4);
     buttons[random2()].style.backgroundColor = `rgb(${random()}, ${random()}, ${random()})`
 
-};
+}
